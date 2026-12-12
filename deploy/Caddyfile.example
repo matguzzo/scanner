@@ -1,0 +1,5 @@
+# Add to the Caddyfile on the server. Caddy fetches the HTTPS certificate itself.
+scanner.example.com {
+	reverse_proxy 127.0.0.1:8080
+	header X-Robots-Tag "noindex, nofollow"
+}

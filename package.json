@@ -1,0 +1,14 @@
+{
+  "name": "scanner",
+  "version": "0.1.0",
+  "private": true,
+  "license": "AGPL-3.0-or-later",
+  "type": "module",
+  "description": "Scanner — Pay less, buy fair",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/",
+    "dev": "node --disable-warning=ExperimentalWarning test/dev-server.js"
+  }
+}

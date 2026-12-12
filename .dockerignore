@@ -1,0 +1,11 @@
+node_modules
+data
+.env
+*.sqlite*
+.git
+.gitignore
+.DS_Store
+test
+README.md
+docker-compose.yml
+Dockerfile

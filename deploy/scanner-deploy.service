@@ -1,0 +1,9 @@
+[Unit]
+Description=Scanner: deploy latest main from GitHub
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=scanner
+ExecStart=/opt/scanner/deploy/pull-deploy.sh
